@@ -1,0 +1,2626 @@
+[
+    {
+        "game_name": "Sekiro: Shadows Die Twice",
+        "review_score": 91,
+        "main_story_playtime": 30.14,
+        "main_extra_playtime": 43.16,
+        "completionist_playtime": 69.8,
+        "all_styles_playtime": 45.57
+    },
+    {
+        "game_name": "Sekiro: Shadows Die Twice - Gauntlets of Strength",
+        "review_score": 93,
+        "main_story_playtime": 26.45,
+        "main_extra_playtime": 40.22,
+        "completionist_playtime": 46.4,
+        "all_styles_playtime": 39.46
+    },
+    {
+        "game_name": "Kingdom Hearts III",
+        "review_score": 78,
+        "main_story_playtime": 28.85,
+        "main_extra_playtime": 40.06,
+        "completionist_playtime": 64.54,
+        "all_styles_playtime": 37.68
+    },
+    {
+        "game_name": "Kingdom Hearts III Re:Mind",
+        "review_score": 76,
+        "main_story_playtime": 4.19,
+        "main_extra_playtime": 10.37,
+        "completionist_playtime": 18.2,
+        "all_styles_playtime": 7.04
+    },
+    {
+        "game_name": "Nioh",
+        "review_score": 78,
+        "main_story_playtime": 35.87,
+        "main_extra_playtime": 63.83,
+        "completionist_playtime": 98.59,
+        "all_styles_playtime": 64.1
+    },
+    {
+        "game_name": "Nioh 2",
+        "review_score": 83,
+        "main_story_playtime": 44.78,
+        "main_extra_playtime": 73.07,
+        "completionist_playtime": 105.43,
+        "all_styles_playtime": 73.13
+    },
+    {
+        "game_name": "Nioh 3",
+        "review_score": 58,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.0
+    },
+    {
+        "game_name": "Nioh Collection",
+        "review_score": 90,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 160.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 160.0
+    },
+    {
+        "game_name": "The Legend of Zelda: Breath of the Wild",
+        "review_score": 93,
+        "main_story_playtime": 50.35,
+        "main_extra_playtime": 98.27,
+        "completionist_playtime": 193.33,
+        "all_styles_playtime": 92.57
+    },
+    {
+        "game_name": "The Legend of Zelda: Breath of the Wild - The Champions' Ballad",
+        "review_score": 84,
+        "main_story_playtime": 10.01,
+        "main_extra_playtime": 12.34,
+        "completionist_playtime": 13.34,
+        "all_styles_playtime": 12.07
+    },
+    {
+        "game_name": "The Legend of Zelda: Breath of the Wild - The Master Trials",
+        "review_score": 80,
+        "main_story_playtime": 4.37,
+        "main_extra_playtime": 7.47,
+        "completionist_playtime": 8.37,
+        "all_styles_playtime": 6.65
+    },
+    {
+        "game_name": "Lost Eidolons",
+        "review_score": 69,
+        "main_story_playtime": 34.58,
+        "main_extra_playtime": 55.29,
+        "completionist_playtime": 68.67,
+        "all_styles_playtime": 51.73
+    },
+    {
+        "game_name": "Lost Eidolons: Veil of the Witch",
+        "review_score": 0,
+        "main_story_playtime": 16.86,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 16.86
+    },
+    {
+        "game_name": "Elden Ring",
+        "review_score": 93,
+        "main_story_playtime": 59.9,
+        "main_extra_playtime": 101.03,
+        "completionist_playtime": 135.28,
+        "all_styles_playtime": 105.23
+    },
+    {
+        "game_name": "Elden Ring: Nightreign",
+        "review_score": 80,
+        "main_story_playtime": 28.09,
+        "main_extra_playtime": 40.22,
+        "completionist_playtime": 65.7,
+        "all_styles_playtime": 43.01
+    },
+    {
+        "game_name": "Elden Ring: Shadow of the Erdtree",
+        "review_score": 89,
+        "main_story_playtime": 25.67,
+        "main_extra_playtime": 38.83,
+        "completionist_playtime": 50.87,
+        "all_styles_playtime": 40.12
+    },
+    {
+        "game_name": "Elden Ring: The Convergence",
+        "review_score": 87,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 11.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 11.0
+    },
+    {
+        "game_name": "Elden Ring GB",
+        "review_score": 62,
+        "main_story_playtime": 0.38,
+        "main_extra_playtime": 0.48,
+        "completionist_playtime": 0.52,
+        "all_styles_playtime": 0.4
+    },
+    {
+        "game_name": "RoboCop: Rogue City",
+        "review_score": 76,
+        "main_story_playtime": 11.97,
+        "main_extra_playtime": 15.28,
+        "completionist_playtime": 16.74,
+        "all_styles_playtime": 15.27
+    },
+    {
+        "game_name": "RoboCop: Rogue City - Unfinished Business",
+        "review_score": 73,
+        "main_story_playtime": 7.37,
+        "main_extra_playtime": 10.37,
+        "completionist_playtime": 11.03,
+        "all_styles_playtime": 10.09
+    },
+    {
+        "game_name": "Have a Nice Death",
+        "review_score": 69,
+        "main_story_playtime": 9.36,
+        "main_extra_playtime": 27.96,
+        "completionist_playtime": 66.61,
+        "all_styles_playtime": 16.61
+    },
+    {
+        "game_name": "Afterimage",
+        "review_score": 78,
+        "main_story_playtime": 24.56,
+        "main_extra_playtime": 34.66,
+        "completionist_playtime": 42.43,
+        "all_styles_playtime": 35.89
+    },
+    {
+        "game_name": "Prey",
+        "review_score": 83,
+        "main_story_playtime": 16.27,
+        "main_extra_playtime": 28.02,
+        "completionist_playtime": 46.78,
+        "all_styles_playtime": 27.11
+    },
+    {
+        "game_name": "Prey",
+        "review_score": 74,
+        "main_story_playtime": 7.04,
+        "main_extra_playtime": 8.34,
+        "completionist_playtime": 10.71,
+        "all_styles_playtime": 7.6
+    },
+    {
+        "game_name": "Prey: Mooncrash",
+        "review_score": 80,
+        "main_story_playtime": 11.58,
+        "main_extra_playtime": 15.93,
+        "completionist_playtime": 20.66,
+        "all_styles_playtime": 16.59
+    },
+    {
+        "game_name": "Wings of Prey",
+        "review_score": 68,
+        "main_story_playtime": 8.07,
+        "main_extra_playtime": 9.77,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 9.12
+    },
+    {
+        "game_name": "Man of Prey",
+        "review_score": 60,
+        "main_story_playtime": 21.71,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 33.0,
+        "all_styles_playtime": 29.24
+    },
+    {
+        "game_name": "Prey the Stars",
+        "review_score": 45,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.0
+    },
+    {
+        "game_name": "Birds of Prey",
+        "review_score": 0,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.0
+    },
+    {
+        "game_name": "Beasts of Prey",
+        "review_score": 0,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.0
+    },
+    {
+        "game_name": "Primal Prey",
+        "review_score": 70,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.0
+    },
+    {
+        "game_name": "Prey with Gun",
+        "review_score": 0,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.0
+    },
+    {
+        "game_name": "Warhammer 40,000: Rogue Trader",
+        "review_score": 83,
+        "main_story_playtime": 64.75,
+        "main_extra_playtime": 102.35,
+        "completionist_playtime": 153.79,
+        "all_styles_playtime": 103.46
+    },
+    {
+        "game_name": "Warhammer 40,000: Rogue Trader - Void Shadows",
+        "review_score": 81,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 14.25,
+        "completionist_playtime": 15.0,
+        "all_styles_playtime": 14.56
+    },
+    {
+        "game_name": "Doom",
+        "review_score": 84,
+        "main_story_playtime": 11.59,
+        "main_extra_playtime": 16.43,
+        "completionist_playtime": 27.1,
+        "all_styles_playtime": 14.54
+    },
+    {
+        "game_name": "Kingdoms of Amalur: Re-Reckoning",
+        "review_score": 70,
+        "main_story_playtime": 23.21,
+        "main_extra_playtime": 53.47,
+        "completionist_playtime": 102.31,
+        "all_styles_playtime": 59.48
+    },
+    {
+        "game_name": "Kingdoms of Amalur: Re-Reckoning - Fatesworn",
+        "review_score": 65,
+        "main_story_playtime": 9.25,
+        "main_extra_playtime": 16.58,
+        "completionist_playtime": 19.54,
+        "all_styles_playtime": 16.48
+    },
+    {
+        "game_name": "Death Stranding",
+        "review_score": 85,
+        "main_story_playtime": 40.48,
+        "main_extra_playtime": 60.02,
+        "completionist_playtime": 112.9,
+        "all_styles_playtime": 57.76
+    },
+    {
+        "game_name": "Death Stranding: Director's Cut",
+        "review_score": 86,
+        "main_story_playtime": 37.88,
+        "main_extra_playtime": 58.91,
+        "completionist_playtime": 112.05,
+        "all_styles_playtime": 58.82
+    },
+    {
+        "game_name": "Death Stranding 2: On The Beach",
+        "review_score": 89,
+        "main_story_playtime": 35.17,
+        "main_extra_playtime": 63.12,
+        "completionist_playtime": 114.81,
+        "all_styles_playtime": 67.1
+    },
+    {
+        "game_name": "Spyro Reignited Trilogy",
+        "review_score": 81,
+        "main_story_playtime": 17.17,
+        "main_extra_playtime": 26.35,
+        "completionist_playtime": 33.8,
+        "all_styles_playtime": 30.35
+    },
+    {
+        "game_name": "Crash Bandicoot N. Sane Trilogy",
+        "review_score": 79,
+        "main_story_playtime": 14.97,
+        "main_extra_playtime": 24.07,
+        "completionist_playtime": 46.57,
+        "all_styles_playtime": 23.12
+    },
+    {
+        "game_name": "Detroit: Become Human",
+        "review_score": 83,
+        "main_story_playtime": 12.07,
+        "main_extra_playtime": 15.75,
+        "completionist_playtime": 32.01,
+        "all_styles_playtime": 14.15
+    },
+    {
+        "game_name": "Marvel's Guardians of the Galaxy",
+        "review_score": 82,
+        "main_story_playtime": 17.6,
+        "main_extra_playtime": 20.39,
+        "completionist_playtime": 26.0,
+        "all_styles_playtime": 19.93
+    },
+    {
+        "game_name": "Guardians of the Galaxy: The Telltale Series",
+        "review_score": 72,
+        "main_story_playtime": 8.8,
+        "main_extra_playtime": 9.79,
+        "completionist_playtime": 9.97,
+        "all_styles_playtime": 9.36
+    },
+    {
+        "game_name": "Guardians of the Galaxy: The Telltale Series - Episode 4: Who Needs You",
+        "review_score": 74,
+        "main_story_playtime": 1.77,
+        "main_extra_playtime": 1.86,
+        "completionist_playtime": 2.12,
+        "all_styles_playtime": 1.88
+    },
+    {
+        "game_name": "Guardians of the Galaxy: The Telltale Series - Episode 1: Tangled Up in Blue",
+        "review_score": 72,
+        "main_story_playtime": 1.67,
+        "main_extra_playtime": 1.77,
+        "completionist_playtime": 2.08,
+        "all_styles_playtime": 1.81
+    },
+    {
+        "game_name": "Guardians of the Galaxy: The Telltale Series - Episode 2: Under Pressure",
+        "review_score": 70,
+        "main_story_playtime": 1.59,
+        "main_extra_playtime": 1.76,
+        "completionist_playtime": 1.98,
+        "all_styles_playtime": 1.71
+    },
+    {
+        "game_name": "Guardians of the Galaxy: The Telltale Series - Episode 3: More Than a Feeling",
+        "review_score": 72,
+        "main_story_playtime": 1.48,
+        "main_extra_playtime": 1.69,
+        "completionist_playtime": 1.92,
+        "all_styles_playtime": 1.69
+    },
+    {
+        "game_name": "Guardians of the Galaxy: The Telltale Series - Episode 5: Don't Stop Believin'",
+        "review_score": 79,
+        "main_story_playtime": 1.7,
+        "main_extra_playtime": 1.79,
+        "completionist_playtime": 2.02,
+        "all_styles_playtime": 1.8
+    },
+    {
+        "game_name": "Guardians of the Galaxy: The Universal Weapon",
+        "review_score": 60,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.0
+    },
+    {
+        "game_name": "Control",
+        "review_score": 80,
+        "main_story_playtime": 11.67,
+        "main_extra_playtime": 19.24,
+        "completionist_playtime": 28.89,
+        "all_styles_playtime": 17.75
+    },
+    {
+        "game_name": "Control: Ultimate Edition",
+        "review_score": 83,
+        "main_story_playtime": 12.79,
+        "main_extra_playtime": 25.46,
+        "completionist_playtime": 38.77,
+        "all_styles_playtime": 25.89
+    },
+    {
+        "game_name": "Flight Control HD",
+        "review_score": 65,
+        "main_story_playtime": 1.69,
+        "main_extra_playtime": 3.84,
+        "completionist_playtime": 9.54,
+        "all_styles_playtime": 5.37
+    },
+    {
+        "game_name": "Control - The Foundation",
+        "review_score": 73,
+        "main_story_playtime": 4.0,
+        "main_extra_playtime": 5.67,
+        "completionist_playtime": 8.0,
+        "all_styles_playtime": 5.5
+    },
+    {
+        "game_name": "Recon Control",
+        "review_score": 0,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.0
+    },
+    {
+        "game_name": "Control - AWE",
+        "review_score": 74,
+        "main_story_playtime": 3.16,
+        "main_extra_playtime": 4.93,
+        "completionist_playtime": 6.75,
+        "all_styles_playtime": 4.63
+    },
+    {
+        "game_name": "Baja: Edge of Control",
+        "review_score": 54,
+        "main_story_playtime": 21.22,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 21.22
+    },
+    {
+        "game_name": "Star Control: Origins",
+        "review_score": 69,
+        "main_story_playtime": 11.98,
+        "main_extra_playtime": 30.02,
+        "completionist_playtime": 30.25,
+        "all_styles_playtime": 25.91
+    },
+    {
+        "game_name": "Kaiju Control Force",
+        "review_score": 0,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.0
+    },
+    {
+        "game_name": "Control Craft 2",
+        "review_score": 50,
+        "main_story_playtime": 2.39,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 2.55,
+        "all_styles_playtime": 2.46
+    },
+    {
+        "game_name": "Ground Control Anthology",
+        "review_score": 73,
+        "main_story_playtime": 22.21,
+        "main_extra_playtime": 30.0,
+        "completionist_playtime": 32.0,
+        "all_styles_playtime": 24.57
+    },
+    {
+        "game_name": "Star Control I and II",
+        "review_score": 0,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.0
+    },
+    {
+        "game_name": "Galaxy Control",
+        "review_score": 0,
+        "main_story_playtime": 20.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 20.0
+    },
+    {
+        "game_name": "Chaos Control",
+        "review_score": 41,
+        "main_story_playtime": 1.08,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 1.08
+    },
+    {
+        "game_name": "Loud House: Outta Control",
+        "review_score": 70,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.0
+    },
+    {
+        "game_name": "Control Craft 3",
+        "review_score": 40,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 4.4,
+        "all_styles_playtime": 4.4
+    },
+    {
+        "game_name": "Days Gone",
+        "review_score": 80,
+        "main_story_playtime": 36.54,
+        "main_extra_playtime": 50.65,
+        "completionist_playtime": 65.46,
+        "all_styles_playtime": 51.12
+    },
+    {
+        "game_name": "Seven: The Days Long Gone",
+        "review_score": 75,
+        "main_story_playtime": 15.31,
+        "main_extra_playtime": 35.71,
+        "completionist_playtime": 72.66,
+        "all_styles_playtime": 44.91
+    },
+    {
+        "game_name": "Days Gone Remastered",
+        "review_score": 84,
+        "main_story_playtime": 36.65,
+        "main_extra_playtime": 46.51,
+        "completionist_playtime": 59.23,
+        "all_styles_playtime": 50.73
+    },
+    {
+        "game_name": "Long Gone Days",
+        "review_score": 73,
+        "main_story_playtime": 9.09,
+        "main_extra_playtime": 11.15,
+        "completionist_playtime": 15.55,
+        "all_styles_playtime": 11.19
+    },
+    {
+        "game_name": "Devil May Cry 5",
+        "review_score": 84,
+        "main_story_playtime": 11.15,
+        "main_extra_playtime": 16.93,
+        "completionist_playtime": 75.8,
+        "all_styles_playtime": 13.56
+    },
+    {
+        "game_name": "Devil May Cry 5: Special Edition",
+        "review_score": 85,
+        "main_story_playtime": 10.22,
+        "main_extra_playtime": 16.79,
+        "completionist_playtime": 84.94,
+        "all_styles_playtime": 13.05
+    },
+    {
+        "game_name": "Devil May Cry 5 - Vergil",
+        "review_score": 87,
+        "main_story_playtime": 5.49,
+        "main_extra_playtime": 6.71,
+        "completionist_playtime": 8.07,
+        "all_styles_playtime": 6.02
+    },
+    {
+        "game_name": "Devil May Cry 5 - Bloody Palace",
+        "review_score": 82,
+        "main_story_playtime": 3.12,
+        "main_extra_playtime": 5.26,
+        "completionist_playtime": 6.38,
+        "all_styles_playtime": 5.12
+    },
+    {
+        "game_name": "Ninja Gaiden: Master Collection",
+        "review_score": 74,
+        "main_story_playtime": 27.36,
+        "main_extra_playtime": 35.17,
+        "completionist_playtime": 107.8,
+        "all_styles_playtime": 51.54
+    },
+    {
+        "game_name": "Ni no Kuni: Wrath of the White Witch",
+        "review_score": 82,
+        "main_story_playtime": 44.08,
+        "main_extra_playtime": 56.2,
+        "completionist_playtime": 91.86,
+        "all_styles_playtime": 55.79
+    },
+    {
+        "game_name": "Record of Lodoss War: Deedlit in Wonder Labyrinth",
+        "review_score": 77,
+        "main_story_playtime": 6.16,
+        "main_extra_playtime": 7.12,
+        "completionist_playtime": 8.78,
+        "all_styles_playtime": 7.15
+    },
+    {
+        "game_name": "Sword of the Vagrant",
+        "review_score": 71,
+        "main_story_playtime": 9.04,
+        "main_extra_playtime": 11.66,
+        "completionist_playtime": 19.07,
+        "all_styles_playtime": 11.65
+    },
+    {
+        "game_name": "Spiritfarer",
+        "review_score": 81,
+        "main_story_playtime": 25.39,
+        "main_extra_playtime": 32.83,
+        "completionist_playtime": 42.47,
+        "all_styles_playtime": 35.28
+    },
+    {
+        "game_name": "The Evil Within",
+        "review_score": 75,
+        "main_story_playtime": 15.33,
+        "main_extra_playtime": 20.03,
+        "completionist_playtime": 40.57,
+        "all_styles_playtime": 17.68
+    },
+    {
+        "game_name": "The Evil Within 2",
+        "review_score": 80,
+        "main_story_playtime": 13.35,
+        "main_extra_playtime": 18.49,
+        "completionist_playtime": 28.26,
+        "all_styles_playtime": 17.54
+    },
+    {
+        "game_name": "The Evil Within: The Assignment",
+        "review_score": 75,
+        "main_story_playtime": 2.98,
+        "main_extra_playtime": 3.09,
+        "completionist_playtime": 4.06,
+        "all_styles_playtime": 3.08
+    },
+    {
+        "game_name": "The Evil Within: The Consequence",
+        "review_score": 76,
+        "main_story_playtime": 2.59,
+        "main_extra_playtime": 2.8,
+        "completionist_playtime": 3.27,
+        "all_styles_playtime": 2.72
+    },
+    {
+        "game_name": "The Evil Within: The Executioner",
+        "review_score": 68,
+        "main_story_playtime": 1.38,
+        "main_extra_playtime": 1.72,
+        "completionist_playtime": 2.43,
+        "all_styles_playtime": 1.58
+    },
+    {
+        "game_name": "The Devil Within: Satgat",
+        "review_score": 76,
+        "main_story_playtime": 12.94,
+        "main_extra_playtime": 15.3,
+        "completionist_playtime": 16.3,
+        "all_styles_playtime": 14.4
+    },
+    {
+        "game_name": "Sleeping Dogs: Definitive Edition",
+        "review_score": 80,
+        "main_story_playtime": 14.35,
+        "main_extra_playtime": 23.65,
+        "completionist_playtime": 41.57,
+        "all_styles_playtime": 24.13
+    },
+    {
+        "game_name": "Sleeping Dogs",
+        "review_score": 82,
+        "main_story_playtime": 15.31,
+        "main_extra_playtime": 22.35,
+        "completionist_playtime": 34.52,
+        "all_styles_playtime": 21.67
+    },
+    {
+        "game_name": "Sleeping Dogs: Nightmare in North Point DLC",
+        "review_score": 65,
+        "main_story_playtime": 1.2,
+        "main_extra_playtime": 1.55,
+        "completionist_playtime": 2.34,
+        "all_styles_playtime": 1.6
+    },
+    {
+        "game_name": "Sleeping Dogs: The Year of the Snake DLC",
+        "review_score": 63,
+        "main_story_playtime": 1.79,
+        "main_extra_playtime": 2.11,
+        "completionist_playtime": 2.69,
+        "all_styles_playtime": 2.14
+    },
+    {
+        "game_name": "Sleeping Dogs: Zodiac Tournament DLC",
+        "review_score": 65,
+        "main_story_playtime": 0.84,
+        "main_extra_playtime": 0.99,
+        "completionist_playtime": 1.07,
+        "all_styles_playtime": 1.0
+    },
+    {
+        "game_name": "Sleeping Dogs: Dragon Master Pack DLC",
+        "review_score": 63,
+        "main_story_playtime": 0.52,
+        "main_extra_playtime": 0.7,
+        "completionist_playtime": 0.83,
+        "all_styles_playtime": 0.7
+    },
+    {
+        "game_name": "Sleeping Dogs: The SWAT Pack DLC",
+        "review_score": 64,
+        "main_story_playtime": 0.74,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.8,
+        "all_styles_playtime": 0.77
+    },
+    {
+        "game_name": "Sleeping Dogs: Wheels of Fury DLC",
+        "review_score": 66,
+        "main_story_playtime": 0.73,
+        "main_extra_playtime": 0.79,
+        "completionist_playtime": 0.85,
+        "all_styles_playtime": 0.78
+    },
+    {
+        "game_name": "Sleeping Dogs: Street Racer Pack DLC",
+        "review_score": 70,
+        "main_story_playtime": 0.38,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.49,
+        "all_styles_playtime": 0.42
+    },
+    {
+        "game_name": "Let Sleeping Dogs Lie",
+        "review_score": 0,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.0
+    },
+    {
+        "game_name": "Alice: Madness Returns",
+        "review_score": 75,
+        "main_story_playtime": 13.96,
+        "main_extra_playtime": 15.85,
+        "completionist_playtime": 22.3,
+        "all_styles_playtime": 15.44
+    },
+    {
+        "game_name": "ASTLIBRA Revision",
+        "review_score": 87,
+        "main_story_playtime": 37.79,
+        "main_extra_playtime": 63.71,
+        "completionist_playtime": 66.42,
+        "all_styles_playtime": 62.04
+    },
+    {
+        "game_name": "Resident Evil 7: Biohazard",
+        "review_score": 83,
+        "main_story_playtime": 9.31,
+        "main_extra_playtime": 11.97,
+        "completionist_playtime": 27.64,
+        "all_styles_playtime": 10.72
+    },
+    {
+        "game_name": "Resident Evil 5",
+        "review_score": 72,
+        "main_story_playtime": 12.1,
+        "main_extra_playtime": 16.8,
+        "completionist_playtime": 35.32,
+        "all_styles_playtime": 14.7
+    },
+    {
+        "game_name": "Resident Evil: HD Remaster",
+        "review_score": 83,
+        "main_story_playtime": 11.22,
+        "main_extra_playtime": 14.96,
+        "completionist_playtime": 31.48,
+        "all_styles_playtime": 13.64
+    },
+    {
+        "game_name": "Resident Evil 6",
+        "review_score": 63,
+        "main_story_playtime": 20.92,
+        "main_extra_playtime": 27.27,
+        "completionist_playtime": 52.22,
+        "all_styles_playtime": 24.16
+    },
+    {
+        "game_name": "Resident Evil: Revelations",
+        "review_score": 73,
+        "main_story_playtime": 8.39,
+        "main_extra_playtime": 12.76,
+        "completionist_playtime": 36.16,
+        "all_styles_playtime": 9.89
+    },
+    {
+        "game_name": "Resident Evil: Revelations 2",
+        "review_score": 72,
+        "main_story_playtime": 10.21,
+        "main_extra_playtime": 15.9,
+        "completionist_playtime": 33.51,
+        "all_styles_playtime": 12.54
+    },
+    {
+        "game_name": "Umbrella Corps",
+        "review_score": 33,
+        "main_story_playtime": 4.47,
+        "main_extra_playtime": 4.76,
+        "completionist_playtime": 12.0,
+        "all_styles_playtime": 4.67
+    },
+    {
+        "game_name": "Resident Evil Code: Veronica X",
+        "review_score": 74,
+        "main_story_playtime": 11.57,
+        "main_extra_playtime": 14.09,
+        "completionist_playtime": 17.52,
+        "all_styles_playtime": 12.34
+    },
+    {
+        "game_name": "Koudelka",
+        "review_score": 75,
+        "main_story_playtime": 12.28,
+        "main_extra_playtime": 13.9,
+        "completionist_playtime": 16.83,
+        "all_styles_playtime": 13.6
+    },
+    {
+        "game_name": "Metal Gear Solid",
+        "review_score": 89,
+        "main_story_playtime": 11.26,
+        "main_extra_playtime": 13.01,
+        "completionist_playtime": 17.64,
+        "all_styles_playtime": 12.09
+    },
+    {
+        "game_name": "Metal Gear Solid",
+        "review_score": 77,
+        "main_story_playtime": 5.25,
+        "main_extra_playtime": 8.13,
+        "completionist_playtime": 10.17,
+        "all_styles_playtime": 5.79
+    },
+    {
+        "game_name": "Metal Gear Solid V: The Phantom Pain",
+        "review_score": 84,
+        "main_story_playtime": 45.58,
+        "main_extra_playtime": 81.82,
+        "completionist_playtime": 164.39,
+        "all_styles_playtime": 80.41
+    },
+    {
+        "game_name": "Metal Gear Solid V: Ground Zeroes",
+        "review_score": 74,
+        "main_story_playtime": 1.85,
+        "main_extra_playtime": 6.63,
+        "completionist_playtime": 20.79,
+        "all_styles_playtime": 3.79
+    },
+    {
+        "game_name": "Metal Gear Solid \u0394: Snake Eater",
+        "review_score": 85,
+        "main_story_playtime": 12.11,
+        "main_extra_playtime": 15.55,
+        "completionist_playtime": 25.15,
+        "all_styles_playtime": 13.89
+    },
+    {
+        "game_name": "Metal Gear Solid 2: Sons of Liberty",
+        "review_score": 87,
+        "main_story_playtime": 13.15,
+        "main_extra_playtime": 15.26,
+        "completionist_playtime": 28.26,
+        "all_styles_playtime": 14.02
+    },
+    {
+        "game_name": "Metal Gear Solid 3: Snake Eater",
+        "review_score": 92,
+        "main_story_playtime": 15.81,
+        "main_extra_playtime": 19.75,
+        "completionist_playtime": 25.26,
+        "all_styles_playtime": 16.87
+    },
+    {
+        "game_name": "Metal Gear Solid 4: Guns of the Patriots",
+        "review_score": 86,
+        "main_story_playtime": 18.31,
+        "main_extra_playtime": 21.34,
+        "completionist_playtime": 34.13,
+        "all_styles_playtime": 19.55
+    },
+    {
+        "game_name": "Metal Gear Solid: Peace Walker",
+        "review_score": 79,
+        "main_story_playtime": 18.06,
+        "main_extra_playtime": 28.56,
+        "completionist_playtime": 95.81,
+        "all_styles_playtime": 26.12
+    },
+    {
+        "game_name": "Metal Gear & Metal Gear 2: Solid Snake",
+        "review_score": 72,
+        "main_story_playtime": 8.08,
+        "main_extra_playtime": 11.15,
+        "completionist_playtime": 14.28,
+        "all_styles_playtime": 11.92
+    },
+    {
+        "game_name": "Metal Gear Solid: The Twin Snakes",
+        "review_score": 83,
+        "main_story_playtime": 10.08,
+        "main_extra_playtime": 11.5,
+        "completionist_playtime": 18.52,
+        "all_styles_playtime": 10.4
+    },
+    {
+        "game_name": "Metal Gear Solid 2: Substance",
+        "review_score": 88,
+        "main_story_playtime": 13.39,
+        "main_extra_playtime": 15.7,
+        "completionist_playtime": 47.52,
+        "all_styles_playtime": 15.05
+    },
+    {
+        "game_name": "Metal Gear Solid V: The Definitive Experience",
+        "review_score": 85,
+        "main_story_playtime": 51.44,
+        "main_extra_playtime": 80.71,
+        "completionist_playtime": 179.47,
+        "all_styles_playtime": 82.38
+    },
+    {
+        "game_name": "Metal Gear Solid: VR Missions",
+        "review_score": 73,
+        "main_story_playtime": 15.34,
+        "main_extra_playtime": 15.85,
+        "completionist_playtime": 23.69,
+        "all_styles_playtime": 18.12
+    },
+    {
+        "game_name": "Metal Gear 2: Solid Snake",
+        "review_score": 75,
+        "main_story_playtime": 6.38,
+        "main_extra_playtime": 6.89,
+        "completionist_playtime": 7.08,
+        "all_styles_playtime": 6.56
+    },
+    {
+        "game_name": "Metal Gear Solid 3: Subsistence",
+        "review_score": 93,
+        "main_story_playtime": 16.02,
+        "main_extra_playtime": 19.03,
+        "completionist_playtime": 28.67,
+        "all_styles_playtime": 17.13
+    },
+    {
+        "game_name": "Metal Gear Solid HD Collection",
+        "review_score": 92,
+        "main_story_playtime": 46.28,
+        "main_extra_playtime": 59.38,
+        "completionist_playtime": 101.42,
+        "all_styles_playtime": 57.27
+    },
+    {
+        "game_name": "Metal Gear Solid: Snake Eater 3D",
+        "review_score": 84,
+        "main_story_playtime": 16.7,
+        "main_extra_playtime": 22.14,
+        "completionist_playtime": 28.78,
+        "all_styles_playtime": 18.04
+    },
+    {
+        "game_name": "Metal Gear Solid: Master Collection Vol. 1",
+        "review_score": 89,
+        "main_story_playtime": 41.85,
+        "main_extra_playtime": 43.72,
+        "completionist_playtime": 80.39,
+        "all_styles_playtime": 48.12
+    },
+    {
+        "game_name": "Metal Gear Solid: Portable Ops",
+        "review_score": 69,
+        "main_story_playtime": 11.27,
+        "main_extra_playtime": 15.72,
+        "completionist_playtime": 29.0,
+        "all_styles_playtime": 13.13
+    },
+    {
+        "game_name": "Parasite Eve",
+        "review_score": 80,
+        "main_story_playtime": 9.76,
+        "main_extra_playtime": 12.21,
+        "completionist_playtime": 31.47,
+        "all_styles_playtime": 11.28
+    },
+    {
+        "game_name": "Parasite Eve II",
+        "review_score": 76,
+        "main_story_playtime": 11.9,
+        "main_extra_playtime": 15.57,
+        "completionist_playtime": 20.6,
+        "all_styles_playtime": 13.75
+    },
+    {
+        "game_name": "The 3rd Birthday",
+        "review_score": 70,
+        "main_story_playtime": 10.28,
+        "main_extra_playtime": 16.81,
+        "completionist_playtime": 28.93,
+        "all_styles_playtime": 11.54
+    },
+    {
+        "game_name": "Valkyrie Profile",
+        "review_score": 83,
+        "main_story_playtime": 31.29,
+        "main_extra_playtime": 36.34,
+        "completionist_playtime": 61.32,
+        "all_styles_playtime": 36.82
+    },
+    {
+        "game_name": "Valkyrie Profile 2: Silmeria",
+        "review_score": 80,
+        "main_story_playtime": 42.95,
+        "main_extra_playtime": 52.38,
+        "completionist_playtime": 80.38,
+        "all_styles_playtime": 53.67
+    },
+    {
+        "game_name": "Valkyrie Profile: Covenant of the Plume",
+        "review_score": 67,
+        "main_story_playtime": 16.02,
+        "main_extra_playtime": 26.54,
+        "completionist_playtime": 46.49,
+        "all_styles_playtime": 22.86
+    },
+    {
+        "game_name": "Dino Crisis",
+        "review_score": 75,
+        "main_story_playtime": 6.57,
+        "main_extra_playtime": 8.54,
+        "completionist_playtime": 10.24,
+        "all_styles_playtime": 7.15
+    },
+    {
+        "game_name": "Dino Crisis 2",
+        "review_score": 77,
+        "main_story_playtime": 5.4,
+        "main_extra_playtime": 8.17,
+        "completionist_playtime": 17.56,
+        "all_styles_playtime": 6.04
+    },
+    {
+        "game_name": "Dino Crisis 3",
+        "review_score": 50,
+        "main_story_playtime": 6.78,
+        "main_extra_playtime": 9.47,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 7.27
+    },
+    {
+        "game_name": "Dino Stalker",
+        "review_score": 54,
+        "main_story_playtime": 1.42,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 6.5,
+        "all_styles_playtime": 1.52
+    },
+    {
+        "game_name": "MediEvil",
+        "review_score": 76,
+        "main_story_playtime": 6.51,
+        "main_extra_playtime": 7.46,
+        "completionist_playtime": 8.02,
+        "all_styles_playtime": 7.35
+    },
+    {
+        "game_name": "MediEvil",
+        "review_score": 72,
+        "main_story_playtime": 9.33,
+        "main_extra_playtime": 10.86,
+        "completionist_playtime": 15.59,
+        "all_styles_playtime": 12.59
+    },
+    {
+        "game_name": "MediEvil 2",
+        "review_score": 73,
+        "main_story_playtime": 6.86,
+        "main_extra_playtime": 6.92,
+        "completionist_playtime": 7.2,
+        "all_styles_playtime": 7.09
+    },
+    {
+        "game_name": "MediEvil: Resurrection",
+        "review_score": 69,
+        "main_story_playtime": 9.69,
+        "main_extra_playtime": 10.57,
+        "completionist_playtime": 10.64,
+        "all_styles_playtime": 10.32
+    },
+    {
+        "game_name": "MediEvil: Rolling Demo",
+        "review_score": 0,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.0
+    },
+    {
+        "game_name": "Resident Evil",
+        "review_score": 87,
+        "main_story_playtime": 11.5,
+        "main_extra_playtime": 14.02,
+        "completionist_playtime": 23.45,
+        "all_styles_playtime": 12.8
+    },
+    {
+        "game_name": "Resident Evil",
+        "review_score": 81,
+        "main_story_playtime": 6.77,
+        "main_extra_playtime": 8.39,
+        "completionist_playtime": 15.07,
+        "all_styles_playtime": 7.91
+    },
+    {
+        "game_name": "Resident Evil 2",
+        "review_score": 88,
+        "main_story_playtime": 8.79,
+        "main_extra_playtime": 15.41,
+        "completionist_playtime": 36.67,
+        "all_styles_playtime": 12.53
+    },
+    {
+        "game_name": "Resident Evil 4",
+        "review_score": 91,
+        "main_story_playtime": 16.16,
+        "main_extra_playtime": 21.51,
+        "completionist_playtime": 64.76,
+        "all_styles_playtime": 21.41
+    },
+    {
+        "game_name": "Resident Evil 3",
+        "review_score": 75,
+        "main_story_playtime": 6.04,
+        "main_extra_playtime": 7.66,
+        "completionist_playtime": 20.55,
+        "all_styles_playtime": 7.35
+    },
+    {
+        "game_name": "Resident Evil 7: Biohazard",
+        "review_score": 83,
+        "main_story_playtime": 9.31,
+        "main_extra_playtime": 11.97,
+        "completionist_playtime": 27.64,
+        "all_styles_playtime": 10.72
+    },
+    {
+        "game_name": "Resident Evil Village",
+        "review_score": 84,
+        "main_story_playtime": 9.88,
+        "main_extra_playtime": 12.85,
+        "completionist_playtime": 38.46,
+        "all_styles_playtime": 12.39
+    },
+    {
+        "game_name": "Resident Evil 4",
+        "review_score": 89,
+        "main_story_playtime": 15.59,
+        "main_extra_playtime": 19.5,
+        "completionist_playtime": 31.5,
+        "all_styles_playtime": 18.02
+    },
+    {
+        "game_name": "Resident Evil 5",
+        "review_score": 72,
+        "main_story_playtime": 12.1,
+        "main_extra_playtime": 16.8,
+        "completionist_playtime": 35.32,
+        "all_styles_playtime": 14.7
+    },
+    {
+        "game_name": "Resident Evil: HD Remaster",
+        "review_score": 83,
+        "main_story_playtime": 11.22,
+        "main_extra_playtime": 14.96,
+        "completionist_playtime": 31.48,
+        "all_styles_playtime": 13.64
+    },
+    {
+        "game_name": "Resident Evil 6",
+        "review_score": 63,
+        "main_story_playtime": 20.92,
+        "main_extra_playtime": 27.27,
+        "completionist_playtime": 52.22,
+        "all_styles_playtime": 24.16
+    },
+    {
+        "game_name": "Resident Evil: Revelations",
+        "review_score": 73,
+        "main_story_playtime": 8.39,
+        "main_extra_playtime": 12.76,
+        "completionist_playtime": 36.16,
+        "all_styles_playtime": 9.89
+    },
+    {
+        "game_name": "Resident Evil Zero: HD Remaster",
+        "review_score": 70,
+        "main_story_playtime": 10.22,
+        "main_extra_playtime": 13.36,
+        "completionist_playtime": 24.64,
+        "all_styles_playtime": 11.68
+    },
+    {
+        "game_name": "Resident Evil: Revelations 2",
+        "review_score": 72,
+        "main_story_playtime": 10.21,
+        "main_extra_playtime": 15.9,
+        "completionist_playtime": 33.51,
+        "all_styles_playtime": 12.54
+    },
+    {
+        "game_name": "Resident Evil: Resistance",
+        "review_score": 48,
+        "main_story_playtime": 0.93,
+        "main_extra_playtime": 1.47,
+        "completionist_playtime": 27.18,
+        "all_styles_playtime": 5.2
+    },
+    {
+        "game_name": "Resident Evil 2",
+        "review_score": 88,
+        "main_story_playtime": 6.12,
+        "main_extra_playtime": 9.46,
+        "completionist_playtime": 15.47,
+        "all_styles_playtime": 7.87
+    },
+    {
+        "game_name": "Resident Evil Re:Verse",
+        "review_score": 41,
+        "main_story_playtime": 2.01,
+        "main_extra_playtime": 4.07,
+        "completionist_playtime": 6.08,
+        "all_styles_playtime": 4.93
+    },
+    {
+        "game_name": "Resident Evil 3: Nemesis",
+        "review_score": 81,
+        "main_story_playtime": 6.81,
+        "main_extra_playtime": 8.07,
+        "completionist_playtime": 13.12,
+        "all_styles_playtime": 7.4
+    },
+    {
+        "game_name": "Resident Evil 4 - Separate Ways",
+        "review_score": 86,
+        "main_story_playtime": 4.89,
+        "main_extra_playtime": 6.1,
+        "completionist_playtime": 9.64,
+        "all_styles_playtime": 5.71
+    },
+    {
+        "game_name": "Resident Evil Requiem",
+        "review_score": 80,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.0
+    },
+    {
+        "game_name": "Silent Hill",
+        "review_score": 83,
+        "main_story_playtime": 7.06,
+        "main_extra_playtime": 8.12,
+        "completionist_playtime": 14.55,
+        "all_styles_playtime": 7.47
+    },
+    {
+        "game_name": "Silent Hill f",
+        "review_score": 81,
+        "main_story_playtime": 10.62,
+        "main_extra_playtime": 16.43,
+        "completionist_playtime": 34.4,
+        "all_styles_playtime": 13.94
+    },
+    {
+        "game_name": "Silent Hill 2",
+        "review_score": 88,
+        "main_story_playtime": 15.92,
+        "main_extra_playtime": 18.33,
+        "completionist_playtime": 31.68,
+        "all_styles_playtime": 17.73
+    },
+    {
+        "game_name": "Silent Hill 2",
+        "review_score": 91,
+        "main_story_playtime": 8.17,
+        "main_extra_playtime": 9.6,
+        "completionist_playtime": 15.59,
+        "all_styles_playtime": 8.71
+    },
+    {
+        "game_name": "Silent Hill 3",
+        "review_score": 83,
+        "main_story_playtime": 6.21,
+        "main_extra_playtime": 7.98,
+        "completionist_playtime": 11.48,
+        "all_styles_playtime": 6.75
+    },
+    {
+        "game_name": "Silent Hill 4: The Room",
+        "review_score": 72,
+        "main_story_playtime": 9.14,
+        "main_extra_playtime": 10.08,
+        "completionist_playtime": 12.7,
+        "all_styles_playtime": 9.67
+    },
+    {
+        "game_name": "Silent Hill: Homecoming",
+        "review_score": 61,
+        "main_story_playtime": 9.31,
+        "main_extra_playtime": 11.25,
+        "completionist_playtime": 18.35,
+        "all_styles_playtime": 10.52
+    },
+    {
+        "game_name": "Silent Hill: Origins",
+        "review_score": 68,
+        "main_story_playtime": 6.01,
+        "main_extra_playtime": 6.87,
+        "completionist_playtime": 7.75,
+        "all_styles_playtime": 6.22
+    },
+    {
+        "game_name": "P.T.",
+        "review_score": 86,
+        "main_story_playtime": 1.58,
+        "main_extra_playtime": 2.85,
+        "completionist_playtime": 3.96,
+        "all_styles_playtime": 1.92
+    },
+    {
+        "game_name": "Silent Hill: The Short Message",
+        "review_score": 61,
+        "main_story_playtime": 2.04,
+        "main_extra_playtime": 2.12,
+        "completionist_playtime": 2.25,
+        "all_styles_playtime": 2.08
+    },
+    {
+        "game_name": "Silent Hill: Shattered Memories",
+        "review_score": 75,
+        "main_story_playtime": 6.8,
+        "main_extra_playtime": 7.41,
+        "completionist_playtime": 10.87,
+        "all_styles_playtime": 7.07
+    },
+    {
+        "game_name": "Silent Hill: Downpour",
+        "review_score": 66,
+        "main_story_playtime": 9.09,
+        "main_extra_playtime": 12.28,
+        "completionist_playtime": 16.36,
+        "all_styles_playtime": 10.7
+    },
+    {
+        "game_name": "Silent Hill 2: Born From A Wish",
+        "review_score": 76,
+        "main_story_playtime": 1.06,
+        "main_extra_playtime": 1.19,
+        "completionist_playtime": 1.21,
+        "all_styles_playtime": 1.08
+    },
+    {
+        "game_name": "Silent Hill HD Collection",
+        "review_score": 71,
+        "main_story_playtime": 13.88,
+        "main_extra_playtime": 14.53,
+        "completionist_playtime": 30.79,
+        "all_styles_playtime": 15.81
+    },
+    {
+        "game_name": "Silent Hill Remake",
+        "review_score": 0,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.0
+    },
+    {
+        "game_name": "Silent Hill: Orphan",
+        "review_score": 51,
+        "main_story_playtime": 1.3,
+        "main_extra_playtime": 1.5,
+        "completionist_playtime": 1.69,
+        "all_styles_playtime": 1.48
+    },
+    {
+        "game_name": "Silent Hill: The Arcade",
+        "review_score": 61,
+        "main_story_playtime": 1.0,
+        "main_extra_playtime": 1.23,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 1.01
+    },
+    {
+        "game_name": "Silent Hill: Townfall",
+        "review_score": 0,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.0
+    },
+    {
+        "game_name": "Silent Hill: Orphan 3",
+        "review_score": 58,
+        "main_story_playtime": 0.97,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.97
+    },
+    {
+        "game_name": "Silent Hill: Play Novel",
+        "review_score": 51,
+        "main_story_playtime": 2.6,
+        "main_extra_playtime": 3.2,
+        "completionist_playtime": 3.4,
+        "all_styles_playtime": 2.92
+    },
+    {
+        "game_name": "Spider-Man",
+        "review_score": 76,
+        "main_story_playtime": 6.37,
+        "main_extra_playtime": 8.05,
+        "completionist_playtime": 13.46,
+        "all_styles_playtime": 7.85
+    },
+    {
+        "game_name": "Spider-Man",
+        "review_score": 63,
+        "main_story_playtime": 5.83,
+        "main_extra_playtime": 8.72,
+        "completionist_playtime": 12.36,
+        "all_styles_playtime": 6.39
+    },
+    {
+        "game_name": "Spider-Man",
+        "review_score": 58,
+        "main_story_playtime": 1.5,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 1.5
+    },
+    {
+        "game_name": "Spider-Man",
+        "review_score": 0,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.0
+    },
+    {
+        "game_name": "Spider-Man",
+        "review_score": 44,
+        "main_story_playtime": 0.69,
+        "main_extra_playtime": 1.17,
+        "completionist_playtime": 1.5,
+        "all_styles_playtime": 0.81
+    },
+    {
+        "game_name": "Marvel's Spider-Man Remastered",
+        "review_score": 87,
+        "main_story_playtime": 17.93,
+        "main_extra_playtime": 29.22,
+        "completionist_playtime": 44.79,
+        "all_styles_playtime": 32.41
+    },
+    {
+        "game_name": "Marvel's Spider-Man: Miles Morales",
+        "review_score": 81,
+        "main_story_playtime": 7.74,
+        "main_extra_playtime": 12.47,
+        "completionist_playtime": 18.5,
+        "all_styles_playtime": 13.39
+    },
+    {
+        "game_name": "Marvel's Spider-Man 2",
+        "review_score": 85,
+        "main_story_playtime": 17.18,
+        "main_extra_playtime": 23.58,
+        "completionist_playtime": 28.48,
+        "all_styles_playtime": 25.47
+    },
+    {
+        "game_name": "Marvel's Spider-Man",
+        "review_score": 87,
+        "main_story_playtime": 17.01,
+        "main_extra_playtime": 25.53,
+        "completionist_playtime": 35.55,
+        "all_styles_playtime": 27.2
+    },
+    {
+        "game_name": "Spider-Man: Shattered Dimensions",
+        "review_score": 73,
+        "main_story_playtime": 9.79,
+        "main_extra_playtime": 12.22,
+        "completionist_playtime": 24.94,
+        "all_styles_playtime": 10.82
+    },
+    {
+        "game_name": "Spider-Man 2",
+        "review_score": 74,
+        "main_story_playtime": 6.92,
+        "main_extra_playtime": 15.39,
+        "completionist_playtime": 39.43,
+        "all_styles_playtime": 10.11
+    },
+    {
+        "game_name": "The Amazing Spider-Man",
+        "review_score": 67,
+        "main_story_playtime": 8.63,
+        "main_extra_playtime": 13.35,
+        "completionist_playtime": 21.37,
+        "all_styles_playtime": 12.76
+    },
+    {
+        "game_name": "Spider-Man: Web of Shadows",
+        "review_score": 70,
+        "main_story_playtime": 10.0,
+        "main_extra_playtime": 12.17,
+        "completionist_playtime": 20.68,
+        "all_styles_playtime": 11.47
+    },
+    {
+        "game_name": "Ultimate Spider-Man",
+        "review_score": 72,
+        "main_story_playtime": 5.05,
+        "main_extra_playtime": 8.29,
+        "completionist_playtime": 12.16,
+        "all_styles_playtime": 5.99
+    },
+    {
+        "game_name": "Marvel's Spider-Man: Silver Lining",
+        "review_score": 76,
+        "main_story_playtime": 2.05,
+        "main_extra_playtime": 3.05,
+        "completionist_playtime": 4.15,
+        "all_styles_playtime": 3.44
+    },
+    {
+        "game_name": "The Amazing Spider-Man 2",
+        "review_score": 58,
+        "main_story_playtime": 7.09,
+        "main_extra_playtime": 11.73,
+        "completionist_playtime": 24.57,
+        "all_styles_playtime": 10.77
+    },
+    {
+        "game_name": "Spider-Man: Edge of Time",
+        "review_score": 66,
+        "main_story_playtime": 6.85,
+        "main_extra_playtime": 9.3,
+        "completionist_playtime": 11.1,
+        "all_styles_playtime": 7.54
+    },
+    {
+        "game_name": "Spider-Man 3",
+        "review_score": 64,
+        "main_story_playtime": 8.04,
+        "main_extra_playtime": 12.46,
+        "completionist_playtime": 17.38,
+        "all_styles_playtime": 10.29
+    },
+    {
+        "game_name": "Marvel's Spider-Man: The Heist",
+        "review_score": 77,
+        "main_story_playtime": 2.43,
+        "main_extra_playtime": 2.97,
+        "completionist_playtime": 3.55,
+        "all_styles_playtime": 3.07
+    },
+    {
+        "game_name": "Mortal Kombat: Shaolin Monks",
+        "review_score": 78,
+        "main_story_playtime": 6.99,
+        "main_extra_playtime": 8.6,
+        "completionist_playtime": 13.92,
+        "all_styles_playtime": 7.62
+    },
+    {
+        "game_name": "Valkyrie Profile 2: Silmeria",
+        "review_score": 80,
+        "main_story_playtime": 42.95,
+        "main_extra_playtime": 52.38,
+        "completionist_playtime": 80.38,
+        "all_styles_playtime": 53.67
+    },
+    {
+        "game_name": "Shadow Hearts",
+        "review_score": 78,
+        "main_story_playtime": 25.14,
+        "main_extra_playtime": 31.31,
+        "completionist_playtime": 38.77,
+        "all_styles_playtime": 30.18
+    },
+    {
+        "game_name": "Shadow Hearts: Covenant",
+        "review_score": 86,
+        "main_story_playtime": 38.21,
+        "main_extra_playtime": 51.86,
+        "completionist_playtime": 68.8,
+        "all_styles_playtime": 48.38
+    },
+    {
+        "game_name": "Shadow Hearts: From the New World",
+        "review_score": 75,
+        "main_story_playtime": 39.21,
+        "main_extra_playtime": 46.07,
+        "completionist_playtime": 63.32,
+        "all_styles_playtime": 47.22
+    },
+    {
+        "game_name": "Clock Tower",
+        "review_score": 70,
+        "main_story_playtime": 2.96,
+        "main_extra_playtime": 3.62,
+        "completionist_playtime": 5.62,
+        "all_styles_playtime": 3.43
+    },
+    {
+        "game_name": "Clock Tower",
+        "review_score": 66,
+        "main_story_playtime": 2.89,
+        "main_extra_playtime": 6.07,
+        "completionist_playtime": 10.91,
+        "all_styles_playtime": 3.64
+    },
+    {
+        "game_name": "Clock Tower: Rewind",
+        "review_score": 74,
+        "main_story_playtime": 3.66,
+        "main_extra_playtime": 6.64,
+        "completionist_playtime": 10.96,
+        "all_styles_playtime": 5.14
+    },
+    {
+        "game_name": "Clock Tower II: The Struggle Within",
+        "review_score": 40,
+        "main_story_playtime": 4.87,
+        "main_extra_playtime": 6.04,
+        "completionist_playtime": 6.91,
+        "all_styles_playtime": 5.25
+    },
+    {
+        "game_name": "Clock Tower 3",
+        "review_score": 65,
+        "main_story_playtime": 6.34,
+        "main_extra_playtime": 7.03,
+        "completionist_playtime": 8.6,
+        "all_styles_playtime": 6.65
+    },
+    {
+        "game_name": "Jeanne at the Clock Tower",
+        "review_score": 0,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.0
+    },
+    {
+        "game_name": "Clock Tower: Ready for the Next",
+        "review_score": 18,
+        "main_story_playtime": 0.05,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.05
+    },
+    {
+        "game_name": "Castlevania: Curse of Darkness",
+        "review_score": 76,
+        "main_story_playtime": 12.6,
+        "main_extra_playtime": 17.46,
+        "completionist_playtime": 25.39,
+        "all_styles_playtime": 15.14
+    },
+    {
+        "game_name": "Kuon",
+        "review_score": 72,
+        "main_story_playtime": 8.45,
+        "main_extra_playtime": 9.43,
+        "completionist_playtime": 9.83,
+        "all_styles_playtime": 9.11
+    },
+    {
+        "game_name": "East Tower: Kuon",
+        "review_score": 63,
+        "main_story_playtime": 1.88,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 2.85,
+        "all_styles_playtime": 2.25
+    },
+    {
+        "game_name": "Haunting Ground",
+        "review_score": 75,
+        "main_story_playtime": 9.14,
+        "main_extra_playtime": 9.3,
+        "completionist_playtime": 11.29,
+        "all_styles_playtime": 9.29
+    },
+    {
+        "game_name": "Rule of Rose",
+        "review_score": 71,
+        "main_story_playtime": 8.86,
+        "main_extra_playtime": 10.59,
+        "completionist_playtime": 10.7,
+        "all_styles_playtime": 9.41
+    },
+    {
+        "game_name": "Michigan: Report from Hell",
+        "review_score": 50,
+        "main_story_playtime": 4.48,
+        "main_extra_playtime": 6.26,
+        "completionist_playtime": 8.05,
+        "all_styles_playtime": 4.65
+    },
+    {
+        "game_name": "Beyond Good & Evil",
+        "review_score": 81,
+        "main_story_playtime": 10.85,
+        "main_extra_playtime": 12.21,
+        "completionist_playtime": 13.2,
+        "all_styles_playtime": 12.01
+    },
+    {
+        "game_name": "Beyond Good & Evil 2",
+        "review_score": 100,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.0
+    },
+    {
+        "game_name": "BloodRayne",
+        "review_score": 67,
+        "main_story_playtime": 7.08,
+        "main_extra_playtime": 8.06,
+        "completionist_playtime": 10.24,
+        "all_styles_playtime": 7.71
+    },
+    {
+        "game_name": "BloodRayne 2",
+        "review_score": 65,
+        "main_story_playtime": 8.99,
+        "main_extra_playtime": 10.02,
+        "completionist_playtime": 10.71,
+        "all_styles_playtime": 9.35
+    },
+    {
+        "game_name": "BloodRayne: Betrayal",
+        "review_score": 61,
+        "main_story_playtime": 4.61,
+        "main_extra_playtime": 7.14,
+        "completionist_playtime": 10.41,
+        "all_styles_playtime": 5.27
+    },
+    {
+        "game_name": "BloodRayne Betrayal: Fresh Bites",
+        "review_score": 62,
+        "main_story_playtime": 4.9,
+        "main_extra_playtime": 5.11,
+        "completionist_playtime": 12.5,
+        "all_styles_playtime": 5.38
+    },
+    {
+        "game_name": "Dirge of Cerberus: Final Fantasy VII",
+        "review_score": 63,
+        "main_story_playtime": 11.45,
+        "main_extra_playtime": 13.9,
+        "completionist_playtime": 34.11,
+        "all_styles_playtime": 12.69
+    },
+    {
+        "game_name": "Fatal Frame",
+        "review_score": 76,
+        "main_story_playtime": 7.54,
+        "main_extra_playtime": 9.19,
+        "completionist_playtime": 10.72,
+        "all_styles_playtime": 7.96
+    },
+    {
+        "game_name": "Fatal Frame: Maiden of Black Water",
+        "review_score": 77,
+        "main_story_playtime": 14.89,
+        "main_extra_playtime": 18.57,
+        "completionist_playtime": 43.87,
+        "all_styles_playtime": 16.86
+    },
+    {
+        "game_name": "Fatal Frame II: Crimson Butterfly",
+        "review_score": 83,
+        "main_story_playtime": 9.31,
+        "main_extra_playtime": 10.62,
+        "completionist_playtime": 21.77,
+        "all_styles_playtime": 9.89
+    },
+    {
+        "game_name": "Fatal Frame III: The Tormented",
+        "review_score": 80,
+        "main_story_playtime": 15.03,
+        "main_extra_playtime": 16.01,
+        "completionist_playtime": 19.99,
+        "all_styles_playtime": 15.82
+    },
+    {
+        "game_name": "Fatal Frame: Mask of the Lunar Eclipse",
+        "review_score": 79,
+        "main_story_playtime": 12.53,
+        "main_extra_playtime": 13.64,
+        "completionist_playtime": 23.42,
+        "all_styles_playtime": 13.63
+    },
+    {
+        "game_name": "Fatal Frame II: Crimson Butterfly Remake",
+        "review_score": 0,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.0
+    },
+    {
+        "game_name": "Project Zero 2: Wii Edition",
+        "review_score": 79,
+        "main_story_playtime": 10.38,
+        "main_extra_playtime": 11.88,
+        "completionist_playtime": 13.58,
+        "all_styles_playtime": 11.09
+    },
+    {
+        "game_name": "Manhunt",
+        "review_score": 72,
+        "main_story_playtime": 10.97,
+        "main_extra_playtime": 13.48,
+        "completionist_playtime": 17.05,
+        "all_styles_playtime": 11.75
+    },
+    {
+        "game_name": "Cyber Manhunt",
+        "review_score": 74,
+        "main_story_playtime": 7.8,
+        "main_extra_playtime": 12.32,
+        "completionist_playtime": 26.44,
+        "all_styles_playtime": 13.82
+    },
+    {
+        "game_name": "Manhunt 2",
+        "review_score": 69,
+        "main_story_playtime": 8.03,
+        "main_extra_playtime": 11.49,
+        "completionist_playtime": 14.11,
+        "all_styles_playtime": 9.01
+    },
+    {
+        "game_name": "Cyber Manhunt 2: New World",
+        "review_score": 80,
+        "main_story_playtime": 7.0,
+        "main_extra_playtime": 11.64,
+        "completionist_playtime": 13.57,
+        "all_styles_playtime": 11.99
+    },
+    {
+        "game_name": "Manhunter",
+        "review_score": 29,
+        "main_story_playtime": 3.24,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 3.24
+    },
+    {
+        "game_name": "Manhunter 2: San Francisco",
+        "review_score": 50,
+        "main_story_playtime": 2.5,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 2.5
+    },
+    {
+        "game_name": "Manhunter: New York",
+        "review_score": 45,
+        "main_story_playtime": 4.61,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 4.61
+    },
+    {
+        "game_name": "Dead or Alive",
+        "review_score": 65,
+        "main_story_playtime": 0.79,
+        "main_extra_playtime": 8.6,
+        "completionist_playtime": 55.78,
+        "all_styles_playtime": 2.19
+    },
+    {
+        "game_name": "Desperados: Wanted Dead or Alive",
+        "review_score": 77,
+        "main_story_playtime": 24.22,
+        "main_extra_playtime": 32.56,
+        "completionist_playtime": 35.38,
+        "all_styles_playtime": 27.95
+    },
+    {
+        "game_name": "Dead or Alive 6",
+        "review_score": 68,
+        "main_story_playtime": 3.11,
+        "main_extra_playtime": 9.77,
+        "completionist_playtime": 68.33,
+        "all_styles_playtime": 8.5
+    },
+    {
+        "game_name": "Dead or Alive 5 Last Round",
+        "review_score": 73,
+        "main_story_playtime": 3.56,
+        "main_extra_playtime": 10.31,
+        "completionist_playtime": 51.89,
+        "all_styles_playtime": 8.21
+    },
+    {
+        "game_name": "Dead or Alive 2",
+        "review_score": 75,
+        "main_story_playtime": 1.05,
+        "main_extra_playtime": 5.7,
+        "completionist_playtime": 17.36,
+        "all_styles_playtime": 2.96
+    },
+    {
+        "game_name": "Dead or Alive 3",
+        "review_score": 74,
+        "main_story_playtime": 2.79,
+        "main_extra_playtime": 4.59,
+        "completionist_playtime": 16.96,
+        "all_styles_playtime": 4.94
+    },
+    {
+        "game_name": "Dead or Alive 4",
+        "review_score": 72,
+        "main_story_playtime": 3.98,
+        "main_extra_playtime": 11.67,
+        "completionist_playtime": 115.53,
+        "all_styles_playtime": 11.75
+    },
+    {
+        "game_name": "Dead or Alive: Dimensions",
+        "review_score": 71,
+        "main_story_playtime": 3.95,
+        "main_extra_playtime": 10.42,
+        "completionist_playtime": 24.66,
+        "all_styles_playtime": 6.04
+    },
+    {
+        "game_name": "Dead or Alive Paradise",
+        "review_score": 56,
+        "main_story_playtime": 15.85,
+        "main_extra_playtime": 29.29,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 20.13
+    },
+    {
+        "game_name": "Dead or Alive Ultimate",
+        "review_score": 73,
+        "main_story_playtime": 3.64,
+        "main_extra_playtime": 4.5,
+        "completionist_playtime": 51.56,
+        "all_styles_playtime": 9.32
+    },
+    {
+        "game_name": "Dead or Alive 5 Plus",
+        "review_score": 72,
+        "main_story_playtime": 4.15,
+        "main_extra_playtime": 9.54,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 4.91
+    },
+    {
+        "game_name": "Dead or Alive 5",
+        "review_score": 71,
+        "main_story_playtime": 3.64,
+        "main_extra_playtime": 15.5,
+        "completionist_playtime": 60.82,
+        "all_styles_playtime": 5.63
+    },
+    {
+        "game_name": "Dead or Alive Xtreme Beach Volleyball",
+        "review_score": 65,
+        "main_story_playtime": 4.4,
+        "main_extra_playtime": 15.0,
+        "completionist_playtime": 100.0,
+        "all_styles_playtime": 10.75
+    },
+    {
+        "game_name": "Dead or Alive 5 Ultimate",
+        "review_score": 78,
+        "main_story_playtime": 4.29,
+        "main_extra_playtime": 20.9,
+        "completionist_playtime": 81.37,
+        "all_styles_playtime": 12.46
+    },
+    {
+        "game_name": "Dead or Alive Xtreme 2",
+        "review_score": 56,
+        "main_story_playtime": 1.43,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 1.43
+    },
+    {
+        "game_name": "Dead or Alive Xtreme 3: Fortune",
+        "review_score": 69,
+        "main_story_playtime": 3.63,
+        "main_extra_playtime": 19.19,
+        "completionist_playtime": 62.16,
+        "all_styles_playtime": 12.9
+    },
+    {
+        "game_name": "Dead or Alive Xtreme Venus Vacation",
+        "review_score": 69,
+        "main_story_playtime": 1.42,
+        "main_extra_playtime": 82.01,
+        "completionist_playtime": 138.43,
+        "all_styles_playtime": 55.03
+    },
+    {
+        "game_name": "Dead or Alive Xtreme 3: Scarlet",
+        "review_score": 68,
+        "main_story_playtime": 4.33,
+        "main_extra_playtime": 22.17,
+        "completionist_playtime": 48.22,
+        "all_styles_playtime": 7.21
+    },
+    {
+        "game_name": "Western Outlaw: Wanted Dead or Alive",
+        "review_score": 0,
+        "main_story_playtime": 7.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 7.45,
+        "all_styles_playtime": 7.22
+    },
+    {
+        "game_name": "Sly Cooper and the Thievius Raccoonus",
+        "review_score": 77,
+        "main_story_playtime": 6.83,
+        "main_extra_playtime": 7.4,
+        "completionist_playtime": 8.37,
+        "all_styles_playtime": 7.48
+    },
+    {
+        "game_name": "Sly Cooper: Thieves in Time",
+        "review_score": 74,
+        "main_story_playtime": 13.09,
+        "main_extra_playtime": 16.49,
+        "completionist_playtime": 25.46,
+        "all_styles_playtime": 16.81
+    },
+    {
+        "game_name": "The Sly Collection",
+        "review_score": 84,
+        "main_story_playtime": 24.98,
+        "main_extra_playtime": 32.59,
+        "completionist_playtime": 37.08,
+        "all_styles_playtime": 33.07
+    },
+    {
+        "game_name": "Silent Hill",
+        "review_score": 83,
+        "main_story_playtime": 7.06,
+        "main_extra_playtime": 8.12,
+        "completionist_playtime": 14.55,
+        "all_styles_playtime": 7.47
+    },
+    {
+        "game_name": "Silent Hill f",
+        "review_score": 81,
+        "main_story_playtime": 10.62,
+        "main_extra_playtime": 16.43,
+        "completionist_playtime": 34.4,
+        "all_styles_playtime": 13.94
+    },
+    {
+        "game_name": "Silent Hill 2",
+        "review_score": 88,
+        "main_story_playtime": 15.92,
+        "main_extra_playtime": 18.33,
+        "completionist_playtime": 31.68,
+        "all_styles_playtime": 17.73
+    },
+    {
+        "game_name": "Silent Hill 2",
+        "review_score": 91,
+        "main_story_playtime": 8.17,
+        "main_extra_playtime": 9.6,
+        "completionist_playtime": 15.59,
+        "all_styles_playtime": 8.71
+    },
+    {
+        "game_name": "Silent Hill 3",
+        "review_score": 83,
+        "main_story_playtime": 6.21,
+        "main_extra_playtime": 7.98,
+        "completionist_playtime": 11.48,
+        "all_styles_playtime": 6.75
+    },
+    {
+        "game_name": "Silent Hill 4: The Room",
+        "review_score": 72,
+        "main_story_playtime": 9.14,
+        "main_extra_playtime": 10.08,
+        "completionist_playtime": 12.7,
+        "all_styles_playtime": 9.67
+    },
+    {
+        "game_name": "Silent Hill: Homecoming",
+        "review_score": 61,
+        "main_story_playtime": 9.31,
+        "main_extra_playtime": 11.25,
+        "completionist_playtime": 18.35,
+        "all_styles_playtime": 10.52
+    },
+    {
+        "game_name": "Silent Hill: Origins",
+        "review_score": 68,
+        "main_story_playtime": 6.01,
+        "main_extra_playtime": 6.87,
+        "completionist_playtime": 7.75,
+        "all_styles_playtime": 6.22
+    },
+    {
+        "game_name": "P.T.",
+        "review_score": 86,
+        "main_story_playtime": 1.58,
+        "main_extra_playtime": 2.85,
+        "completionist_playtime": 3.96,
+        "all_styles_playtime": 1.92
+    },
+    {
+        "game_name": "Silent Hill: The Short Message",
+        "review_score": 61,
+        "main_story_playtime": 2.04,
+        "main_extra_playtime": 2.12,
+        "completionist_playtime": 2.25,
+        "all_styles_playtime": 2.08
+    },
+    {
+        "game_name": "Silent Hill: Shattered Memories",
+        "review_score": 75,
+        "main_story_playtime": 6.8,
+        "main_extra_playtime": 7.41,
+        "completionist_playtime": 10.87,
+        "all_styles_playtime": 7.07
+    },
+    {
+        "game_name": "Silent Hill: Downpour",
+        "review_score": 66,
+        "main_story_playtime": 9.09,
+        "main_extra_playtime": 12.28,
+        "completionist_playtime": 16.36,
+        "all_styles_playtime": 10.7
+    },
+    {
+        "game_name": "Silent Hill 2: Born From A Wish",
+        "review_score": 76,
+        "main_story_playtime": 1.06,
+        "main_extra_playtime": 1.19,
+        "completionist_playtime": 1.21,
+        "all_styles_playtime": 1.08
+    },
+    {
+        "game_name": "Silent Hill HD Collection",
+        "review_score": 71,
+        "main_story_playtime": 13.88,
+        "main_extra_playtime": 14.53,
+        "completionist_playtime": 30.79,
+        "all_styles_playtime": 15.81
+    },
+    {
+        "game_name": "Silent Hill Remake",
+        "review_score": 0,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.0
+    },
+    {
+        "game_name": "Silent Hill: Orphan",
+        "review_score": 51,
+        "main_story_playtime": 1.3,
+        "main_extra_playtime": 1.5,
+        "completionist_playtime": 1.69,
+        "all_styles_playtime": 1.48
+    },
+    {
+        "game_name": "Silent Hill: The Arcade",
+        "review_score": 61,
+        "main_story_playtime": 1.0,
+        "main_extra_playtime": 1.23,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 1.01
+    },
+    {
+        "game_name": "Silent Hill: Townfall",
+        "review_score": 0,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.0
+    },
+    {
+        "game_name": "Silent Hill: Orphan 3",
+        "review_score": 58,
+        "main_story_playtime": 0.97,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.97
+    },
+    {
+        "game_name": "Silent Hill: Play Novel",
+        "review_score": 51,
+        "main_story_playtime": 2.6,
+        "main_extra_playtime": 3.2,
+        "completionist_playtime": 3.4,
+        "all_styles_playtime": 2.92
+    },
+    {
+        "game_name": "Prince of Persia",
+        "review_score": 72,
+        "main_story_playtime": 11.43,
+        "main_extra_playtime": 14.18,
+        "completionist_playtime": 17.32,
+        "all_styles_playtime": 12.96
+    },
+    {
+        "game_name": "Prince of Persia",
+        "review_score": 74,
+        "main_story_playtime": 2.29,
+        "main_extra_playtime": 3.28,
+        "completionist_playtime": 3.73,
+        "all_styles_playtime": 2.77
+    },
+    {
+        "game_name": "Prince of Persia: The Lost Crown",
+        "review_score": 84,
+        "main_story_playtime": 16.76,
+        "main_extra_playtime": 24.51,
+        "completionist_playtime": 31.1,
+        "all_styles_playtime": 24.88
+    },
+    {
+        "game_name": "Prince of Persia: The Sands of Time",
+        "review_score": 80,
+        "main_story_playtime": 8.67,
+        "main_extra_playtime": 9.68,
+        "completionist_playtime": 10.32,
+        "all_styles_playtime": 9.19
+    },
+    {
+        "game_name": "Prince of Persia: Warrior Within",
+        "review_score": 77,
+        "main_story_playtime": 12.21,
+        "main_extra_playtime": 14.93,
+        "completionist_playtime": 16.99,
+        "all_styles_playtime": 14.07
+    },
+    {
+        "game_name": "Prince of Persia: The Two Thrones",
+        "review_score": 78,
+        "main_story_playtime": 9.82,
+        "main_extra_playtime": 10.52,
+        "completionist_playtime": 12.24,
+        "all_styles_playtime": 10.2
+    },
+    {
+        "game_name": "Prince of Persia: The Forgotten Sands",
+        "review_score": 71,
+        "main_story_playtime": 7.87,
+        "main_extra_playtime": 8.93,
+        "completionist_playtime": 10.63,
+        "all_styles_playtime": 8.3
+    },
+    {
+        "game_name": "The Rogue Prince of Persia",
+        "review_score": 77,
+        "main_story_playtime": 9.26,
+        "main_extra_playtime": 13.29,
+        "completionist_playtime": 23.63,
+        "all_styles_playtime": 12.41
+    },
+    {
+        "game_name": "Prince of Persia: The Lost Crown - Mask of Darkness",
+        "review_score": 78,
+        "main_story_playtime": 3.3,
+        "main_extra_playtime": 4.29,
+        "completionist_playtime": 4.3,
+        "all_styles_playtime": 4.18
+    },
+    {
+        "game_name": "Prince of Persia Classic",
+        "review_score": 64,
+        "main_story_playtime": 2.05,
+        "main_extra_playtime": 2.42,
+        "completionist_playtime": 2.86,
+        "all_styles_playtime": 2.12
+    },
+    {
+        "game_name": "Prince of Persia: Revelations",
+        "review_score": 64,
+        "main_story_playtime": 10.54,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 10.54
+    },
+    {
+        "game_name": "Battles of Prince of Persia",
+        "review_score": 61,
+        "main_story_playtime": 7.63,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 7.63
+    },
+    {
+        "game_name": "Prince of Persia: Epilogue DLC",
+        "review_score": 67,
+        "main_story_playtime": 2.14,
+        "main_extra_playtime": 2.67,
+        "completionist_playtime": 2.97,
+        "all_styles_playtime": 2.43
+    },
+    {
+        "game_name": "Prince of Persia: Arabian Nights",
+        "review_score": 56,
+        "main_story_playtime": 4.72,
+        "main_extra_playtime": 7.33,
+        "completionist_playtime": 12.18,
+        "all_styles_playtime": 7.7
+    },
+    {
+        "game_name": "Prince of Persia 2: The Shadow and the Flame",
+        "review_score": 66,
+        "main_story_playtime": 4.87,
+        "main_extra_playtime": 5.24,
+        "completionist_playtime": 4.74,
+        "all_styles_playtime": 5.13
+    },
+    {
+        "game_name": "Prince of Persia Trilogy",
+        "review_score": 77,
+        "main_story_playtime": 33.57,
+        "main_extra_playtime": 36.18,
+        "completionist_playtime": 42.36,
+        "all_styles_playtime": 36.35
+    },
+    {
+        "game_name": "Prince of Persia: The Sands of Time Remake",
+        "review_score": 100,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.0
+    },
+    {
+        "game_name": "Prince of Persia 3D",
+        "review_score": 49,
+        "main_story_playtime": 15.7,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 16.0,
+        "all_styles_playtime": 15.69
+    },
+    {
+        "game_name": "Prince of Persia: Rival Swords",
+        "review_score": 75,
+        "main_story_playtime": 9.67,
+        "main_extra_playtime": 9.83,
+        "completionist_playtime": 12.07,
+        "all_styles_playtime": 9.96
+    },
+    {
+        "game_name": "Prince of Persia: The Two Thrones (Mobile)",
+        "review_score": 0,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.0
+    },
+    {
+        "game_name": "Onimusha: Warlords",
+        "review_score": 77,
+        "main_story_playtime": 4.58,
+        "main_extra_playtime": 5.56,
+        "completionist_playtime": 12.17,
+        "all_styles_playtime": 5.34
+    },
+    {
+        "game_name": "Onimusha 2: Samurai's Destiny",
+        "review_score": 76,
+        "main_story_playtime": 9.18,
+        "main_extra_playtime": 11.28,
+        "completionist_playtime": 16.4,
+        "all_styles_playtime": 10.28
+    },
+    {
+        "game_name": "Onimusha 3: Demon Siege",
+        "review_score": 78,
+        "main_story_playtime": 11.98,
+        "main_extra_playtime": 13.31,
+        "completionist_playtime": 17.24,
+        "all_styles_playtime": 12.66
+    },
+    {
+        "game_name": "Onimusha: Dawn of Dreams",
+        "review_score": 75,
+        "main_story_playtime": 18.39,
+        "main_extra_playtime": 22.16,
+        "completionist_playtime": 27.88,
+        "all_styles_playtime": 21.08
+    },
+    {
+        "game_name": "Onimusha: Way of the Sword",
+        "review_score": 100,
+        "main_story_playtime": 0.0,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 0.0
+    },
+    {
+        "game_name": "Onimusha Tactics",
+        "review_score": 69,
+        "main_story_playtime": 17.74,
+        "main_extra_playtime": 22.81,
+        "completionist_playtime": 33.37,
+        "all_styles_playtime": 22.28
+    },
+    {
+        "game_name": "Genma Onimusha",
+        "review_score": 83,
+        "main_story_playtime": 5.8,
+        "main_extra_playtime": 6.62,
+        "completionist_playtime": 11.91,
+        "all_styles_playtime": 6.98
+    },
+    {
+        "game_name": "Onimusha Blade Warriors",
+        "review_score": 60,
+        "main_story_playtime": 1.12,
+        "main_extra_playtime": 4.9,
+        "completionist_playtime": 24.75,
+        "all_styles_playtime": 4.48
+    },
+    {
+        "game_name": "Onimusha Puzzle: Dark Castle",
+        "review_score": 50,
+        "main_story_playtime": 1.37,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.0,
+        "all_styles_playtime": 1.37
+    },
+    {
+        "game_name": "PICO PARK",
+        "review_score": 73,
+        "main_story_playtime": 3.09,
+        "main_extra_playtime": 3.11,
+        "completionist_playtime": 3.12,
+        "all_styles_playtime": 3.11
+    },
+    {
+        "game_name": "APICO",
+        "review_score": 78,
+        "main_story_playtime": 47.25,
+        "main_extra_playtime": 51.15,
+        "completionist_playtime": 62.33,
+        "all_styles_playtime": 59.44
+    },
+    {
+        "game_name": "God of War",
+        "review_score": 91,
+        "main_story_playtime": 20.56,
+        "main_extra_playtime": 32.88,
+        "completionist_playtime": 51.09,
+        "all_styles_playtime": 32.86
+    },
+    {
+        "game_name": "God of War",
+        "review_score": 81,
+        "main_story_playtime": 9.08,
+        "main_extra_playtime": 10.11,
+        "completionist_playtime": 13.25,
+        "all_styles_playtime": 9.66
+    },
+    {
+        "game_name": "God of War: Ragnar\u00f6k",
+        "review_score": 90,
+        "main_story_playtime": 26.51,
+        "main_extra_playtime": 40.56,
+        "completionist_playtime": 55.36,
+        "all_styles_playtime": 43.49
+    },
+    {
+        "game_name": "God of War III",
+        "review_score": 85,
+        "main_story_playtime": 9.99,
+        "main_extra_playtime": 11.1,
+        "completionist_playtime": 18.52,
+        "all_styles_playtime": 10.73
+    },
+    {
+        "game_name": "God of War II",
+        "review_score": 84,
+        "main_story_playtime": 11.91,
+        "main_extra_playtime": 13.12,
+        "completionist_playtime": 14.52,
+        "all_styles_playtime": 12.28
+    },
+    {
+        "game_name": "God of War: Chains of Olympus",
+        "review_score": 75,
+        "main_story_playtime": 5.44,
+        "main_extra_playtime": 6.07,
+        "completionist_playtime": 9.04,
+        "all_styles_playtime": 5.87
+    },
+    {
+        "game_name": "God of War: Ghost of Sparta",
+        "review_score": 78,
+        "main_story_playtime": 6.28,
+        "main_extra_playtime": 7.06,
+        "completionist_playtime": 9.35,
+        "all_styles_playtime": 6.71
+    },
+    {
+        "game_name": "God of War: Ascension",
+        "review_score": 73,
+        "main_story_playtime": 8.59,
+        "main_extra_playtime": 9.66,
+        "completionist_playtime": 13.96,
+        "all_styles_playtime": 9.25
+    },
+    {
+        "game_name": "God of War: Ragnar\u00f6k - Valhalla",
+        "review_score": 85,
+        "main_story_playtime": 5.95,
+        "main_extra_playtime": 8.6,
+        "completionist_playtime": 10.46,
+        "all_styles_playtime": 8.27
+    },
+    {
+        "game_name": "God of War Collection",
+        "review_score": 85,
+        "main_story_playtime": 20.6,
+        "main_extra_playtime": 23.21,
+        "completionist_playtime": 27.07,
+        "all_styles_playtime": 22.47
+    },
+    {
+        "game_name": "God of War Saga",
+        "review_score": 86,
+        "main_story_playtime": 35.86,
+        "main_extra_playtime": 38.19,
+        "completionist_playtime": 41.05,
+        "all_styles_playtime": 37.45
+    },
+    {
+        "game_name": "God of War: Origins Collection",
+        "review_score": 80,
+        "main_story_playtime": 12.11,
+        "main_extra_playtime": 17.88,
+        "completionist_playtime": 22.53,
+        "all_styles_playtime": 13.47
+    },
+    {
+        "game_name": "God of War: Betrayal",
+        "review_score": 57,
+        "main_story_playtime": 1.95,
+        "main_extra_playtime": 2.65,
+        "completionist_playtime": 3.56,
+        "all_styles_playtime": 2.07
+    },
+    {
+        "game_name": "God of War: A Call from the Wilds",
+        "review_score": 65,
+        "main_story_playtime": 0.75,
+        "main_extra_playtime": 0.0,
+        "completionist_playtime": 0.75,
+        "all_styles_playtime": 0.75
+    },
+    {
+        "game_name": "Metal Gear Solid 2: Sons of Liberty",
+        "review_score": 87,
+        "main_story_playtime": 13.15,
+        "main_extra_playtime": 15.26,
+        "completionist_playtime": 28.26,
+        "all_styles_playtime": 14.02
+    }
+]
